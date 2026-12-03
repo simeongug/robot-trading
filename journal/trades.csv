@@ -1,0 +1,2 @@
+date,symbol,side,qty,est_price,filled_price,status,reason,order_id
+2026-12-03,IEF,buy,1083,90.41,90.33,filled,entrée,ab7826b7-1287-4ce0-9915-ef941508a5a1
