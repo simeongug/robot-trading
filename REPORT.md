@@ -1,14 +1,14 @@
 # Robot de trading : suivi en argent fictif
 
-Dernière exécution : **22/12/2026 20:34 UTC**. Stratégie active : `rotation_momentum` (Rotation mensuelle sur les 3 ETF au momentum le plus fort).
+Dernière exécution : **23/12/2026 20:13 UTC**. Stratégie active : `rotation_momentum` (Rotation mensuelle sur les 3 ETF au momentum le plus fort).
 Compte de démonstration Alpaca : **aucun argent réel n'est engagé**.
 
-## Valeur du compte : 100,449 $
+## Valeur du compte : 100,374 $
 
 | Depuis le 2026-12-03 | Robot | S&P 500 (référence) |
 |---|---|---|
-| Performance | **+0.45%** | +nan% |
-| Jours suivis | 4 | |
+| Performance | **+0.38%** | +nan% |
+| Jours suivis | 5 | |
 
 Le robot est **derrière** le simple achat du S&P 500 pour l'instant.
 
